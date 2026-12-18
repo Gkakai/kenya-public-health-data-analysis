@@ -2,8 +2,9 @@
 .RData
 .Rproj.user/
 .Ruserdata
-*.Rproj
 .Renviron
 .DS_Store
 Thumbs.db
 ~$*
+renv/library/
+renv/staging/
