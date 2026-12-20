@@ -8,3 +8,45 @@ Thumbs.db
 ~$*
 renv/library/
 renv/staging/
+# Restricted and raw survey data
+data/raw/*
+!data/raw/.gitkeep
+
+# Local intermediate and processed datasets
+data/interim/*
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated outputs
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+outputs/tables/*
+!outputs/tables/.gitkeep
+
+# Statistical data files
+*.dta
+*.sav
+*.sas7bdat
+# R files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Local data – never upload restricted DHS microdata
+data/raw/*
+data/processed/*
+*.dta
+*.sav
+*.por
+*.sas7bdat
+*.zip
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,220 @@
+---
+title: "Maternal Healthcare in Kenya"
+subtitle: "Evidence from the 2022 Kenya Demographic and Health Survey"
+author: "Gilbert Kakai"
+date: "2026-12-20"
+date-format: "long"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    code-fold: false
+    embed-resources: true
+    smooth-scroll: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+# 1. Introduction
+
+Maternal healthcare plays an important role in improving the health and wellbeing of women and children. Access to appropriate care during pregnancy, childbirth and the period immediately after delivery can make a significant difference to maternal and newborn health outcomes.
+
+Kenya has made progress in expanding access to maternal healthcare services. However, access is not always equal across population groups and geographical areas. Understanding how women use these services is important in identifying gaps and areas that require further attention.
+
+This report examines selected national maternal healthcare indicators from the 2022 Kenya Demographic and Health Survey (KDHS). It provides an initial overview of antenatal care, facility delivery and postnatal care.
+
+The analysis forms part of the Kenya Public Health Data Analysis portfolio, which uses statistical methods and data visualisation to examine public health issues in the country.
+
+# 2. Project Objectives
+
+The main objective is to examine maternal healthcare utilisation in Kenya using evidence from the KDHS 2022.
+
+The specific objectives are to:
+
+1. Examine national coverage of antenatal care services.
+2. Assess the proportion of women attending four or more antenatal care visits.
+3. Examine the timing of the first antenatal care visit.
+4. Assess the use of health facilities for childbirth.
+5. Examine postnatal care utilisation among mothers.
+6. Establish a foundation for further analysis of geographical and socioeconomic inequalities in maternal healthcare.
+
+# 3. Data Source
+
+The primary source for this project is the Kenya Demographic and Health Survey (KDHS) 2022, conducted as part of the international Demographic and Health Surveys Program.
+
+The KDHS provides nationally representative information on population, reproductive health, maternal and child health, nutrition and other health-related indicators.
+
+For this initial stage, the analysis uses selected national statistics presented in the KDHS 2022 Summary Report.
+
+Individual-level survey microdata have also been requested through The DHS Program. Access to these datasets is pending approval at the time of preparing this report.
+
+**Data source:** Kenya National Bureau of Statistics (KNBS) and ICF, Kenya Demographic and Health Survey 2022.
+
+# 4. Methodology
+
+## 4.1 Analytical Approach
+
+This initial assessment uses descriptive analysis to present selected maternal healthcare indicators at the national level.
+
+The indicators are expressed as percentages to show the reported level of service utilisation and make comparisons between different aspects of maternal healthcare easier.
+
+The figures presented are published national statistics. They are not independent estimates calculated from individual-level survey records.
+
+## 4.2 Indicators Examined
+
+The analysis covers six maternal healthcare indicators:
+
+- Skilled antenatal care.
+- Four or more antenatal care visits.
+- First antenatal care visit during the first trimester.
+- Facility delivery.
+- Maternal postnatal care within two days.
+- Caesarean section.
+
+## 4.3 Data Preparation and Tools
+
+R statistical software is used for data management, analysis and visualisation.
+
+The project uses the following R packages:
+
+- `tidyverse` for data manipulation and visualisation.
+- `ggplot2` for statistical graphics.
+- `janitor` for data cleaning.
+- `haven` for importing survey datasets.
+- `survey` for complex survey analysis.
+
+The project is organised into separate folders for raw data, processed data, scripts, reports, tables and figures to support reproducibility.
+
+# 5. National Maternal Healthcare Indicators
+
+The following table presents selected national maternal healthcare indicators reported in the KDHS 2022 Summary Report.
+
+```{r}
+#| label: tbl-maternal-indicators
+#| tbl-cap: "Selected national maternal healthcare indicators in Kenya, KDHS 2022"
+
+library(tidyverse)
+library(here)
+library(knitr)
+
+maternal_data <- read_csv(
+  here("outputs", "tables", "maternal_health_baseline.csv"),
+  show_col_types = FALSE
+)
+
+maternal_data |>
+  arrange(desc(percentage)) |>
+  mutate(percentage = paste0(percentage, "%")) |>
+  rename(
+    `Maternal health indicator` = indicator,
+    `National coverage` = percentage
+  ) |>
+  kable()
+```
+
+## 5.1 Visual Presentation
+
+The chart below compares the reported national coverage across the six selected indicators.
+
+```{r}
+#| label: fig-maternal-baseline
+#| fig-cap: "National maternal healthcare indicators in Kenya, KDHS 2022"
+#| fig-width: 10
+#| fig-height: 6
+
+library(ggplot2)
+
+maternal_data |>
+  mutate(
+    indicator = forcats::fct_reorder(indicator, percentage)
+  ) |>
+  ggplot(aes(x = percentage, y = indicator)) +
+  geom_col(fill = "steelblue", width = 0.7) +
+  geom_text(
+    aes(label = paste0(percentage, "%")),
+    hjust = -0.3,
+    size = 3.8
+  ) +
+  scale_x_continuous(
+    limits = c(0, 110),
+    breaks = seq(0, 100, 20)
+  ) +
+  labs(
+    title = "Maternal Healthcare Coverage in Kenya",
+    x = "Coverage (%)",
+    y = NULL
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(face = "bold"),
+    panel.grid.minor = element_blank()
+  )
+```
+
+# 6. Discussion of Findings
+
+The national indicators provide an initial picture of maternal healthcare utilisation in Kenya.
+
+Skilled antenatal care coverage is reported at 98%. However, the proportion of women attending four or more antenatal care visits is lower, at 66%. This difference highlights the importance of looking beyond initial contact with healthcare services and examining continuity of care throughout pregnancy.
+
+The timing of the first antenatal care visit is another important consideration. The reported figure of 29% attending during the first trimester suggests that early initiation of antenatal care deserves further attention.
+
+Facility delivery stands at 88%, indicating substantial use of health facilities for childbirth. Nevertheless, the remaining gap provides an important area for further investigation.
+
+Maternal postnatal care within two days is reported at 78%. Postnatal care is important for identifying complications and supporting the health of both mothers and newborns after delivery.
+
+The reported caesarean section rate is 17%. This indicator requires further examination alongside appropriate clinical and demographic context rather than being interpreted as a direct measure of healthcare quality.
+
+Taken together, these figures show that maternal healthcare should be examined as a continuum, from early antenatal attendance through childbirth and postnatal care.
+
+# 7. Limitations
+
+This initial analysis has several limitations.
+
+First, the findings are based on published national statistics from the KDHS 2022 Summary Report. They are not independently calculated estimates from the original survey microdata.
+
+Second, national-level figures do not show the differences that may exist between counties, urban and rural populations, education groups and household wealth categories.
+
+Third, the current analysis does not establish the factors associated with maternal healthcare utilisation.
+
+These limitations will be addressed in subsequent stages when access to the KDHS individual-level and geographical datasets is available.
+
+# 8. Planned Further Analysis
+
+The next stage of the project will involve obtaining and analysing the KDHS 2022 microdata.
+
+The planned activities include:
+
+1. Importing and cleaning the women's Individual Recode dataset.
+2. Identifying the variables required to construct maternal healthcare indicators.
+3. Applying appropriate survey weights, strata and cluster information.
+4. Calculating independent national estimates.
+5. Examining differences by survey region, residence, education and household wealth.
+6. Conducting statistical analysis of factors associated with maternal healthcare utilisation.
+7. Using approved geographical data to explore spatial patterns.
+8. Developing maps, charts and an interactive public health dashboard.
+
+# 9. Conclusion
+
+The KDHS 2022 national indicators show substantial coverage in several areas of maternal healthcare in Kenya. However, differences between initial antenatal care contact, continued attendance, early initiation of care and postnatal services demonstrate why maternal healthcare should be examined as a continuous process.
+
+A more detailed analysis using the original survey microdata will help establish where gaps exist and which population groups may experience greater challenges in accessing maternal healthcare.
+
+This report provides the starting point for a broader analysis of maternal health in Kenya using R and reproducible statistical methods.
+
+# 10. References
+
+Kenya National Bureau of Statistics (KNBS) and ICF. (2023). *Kenya Demographic and Health Survey 2022: Summary Report*. Nairobi, Kenya, and Rockville, Maryland, USA.
+
+The DHS Program. *Demographic and Health Surveys*. https://dhsprogram.com/
+
+---
+
+**Project:** Kenya Public Health Data Analysis  
+**Research theme:** Maternal Health  
+**Geographical scope:** National – Kenya  
+**Software:** R and Quarto
