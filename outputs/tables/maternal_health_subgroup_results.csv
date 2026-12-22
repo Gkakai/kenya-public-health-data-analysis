@@ -1,0 +1,246 @@
+"comparison","group","indicator","valid_records","weighted_percentage","standard_error","lower_95_ci","upper_95_ci"
+"Residence","rural","Four or more ANC visits",6791,62.27,0.78,60.75,63.79
+"Residence","rural","Skilled birth attendance",6795,85.01,0.63,83.79,86.24
+"Residence","rural","Facility delivery",6742,83.93,0.65,82.67,85.2
+"Residence","rural","Caesarean section",6795,12.39,0.51,11.38,13.39
+"Residence","rural","Newborn health check",6687,28.94,0.67,27.64,30.25
+"Residence","urban","Four or more ANC visits",3589,75.58,1.39,72.86,78.3
+"Residence","urban","Skilled birth attendance",3596,97.45,0.33,96.8,98.11
+"Residence","urban","Facility delivery",3596,97.19,0.31,96.57,97.8
+"Residence","urban","Caesarean section",3596,24.17,1.65,20.95,27.4
+"Residence","urban","Newborn health check",3515,37.97,1.67,34.7,41.24
+"Region","baringo","Four or more ANC visits",232,51.95,4.98,42.19,61.72
+"Region","baringo","Skilled birth attendance",232,83.18,5.49,72.42,93.95
+"Region","baringo","Facility delivery",230,81.2,5.44,70.54,91.86
+"Region","baringo","Caesarean section",232,8.92,2.28,4.44,13.39
+"Region","baringo","Newborn health check",229,23.16,2.82,17.63,28.69
+"Region","bomet","Four or more ANC visits",216,55.57,3.31,49.08,62.05
+"Region","bomet","Skilled birth attendance",216,89.1,2.1,84.98,93.21
+"Region","bomet","Facility delivery",215,87.76,2.44,82.99,92.54
+"Region","bomet","Caesarean section",216,13.14,2.76,7.73,18.56
+"Region","bomet","Newborn health check",213,41.29,2.91,35.6,46.99
+"Region","bungoma","Four or more ANC visits",241,70.64,3.24,64.29,76.99
+"Region","bungoma","Skilled birth attendance",242,86.39,2.99,80.53,92.25
+"Region","bungoma","Facility delivery",241,87.19,2.83,81.64,92.74
+"Region","bungoma","Caesarean section",242,10.11,2.29,5.61,14.6
+"Region","bungoma","Newborn health check",241,25.15,3.35,18.58,31.72
+"Region","busia","Four or more ANC visits",242,70.98,3.25,64.61,77.35
+"Region","busia","Skilled birth attendance",242,88.5,2.92,82.78,94.23
+"Region","busia","Facility delivery",242,84.99,2.93,79.25,90.74
+"Region","busia","Caesarean section",242,9.9,1.72,6.52,13.28
+"Region","busia","Newborn health check",235,37.53,3.92,29.85,45.22
+"Region","elgeyo-marakwet","Four or more ANC visits",211,53.53,4.62,44.48,62.59
+"Region","elgeyo-marakwet","Skilled birth attendance",211,96.71,1.29,94.19,99.23
+"Region","elgeyo-marakwet","Facility delivery",210,95.51,1.58,92.41,98.62
+"Region","elgeyo-marakwet","Caesarean section",211,9.51,2.55,4.52,14.51
+"Region","elgeyo-marakwet","Newborn health check",208,37.17,2.99,31.32,43.03
+"Region","embu","Four or more ANC visits",143,63.53,4.43,54.85,72.21
+"Region","embu","Skilled birth attendance",143,97.93,1.66,94.68,101.18
+"Region","embu","Facility delivery",142,96.8,1.5,93.87,99.73
+"Region","embu","Caesarean section",143,23.08,3.48,16.26,29.9
+"Region","embu","Newborn health check",141,72.85,3.2,66.58,79.12
+"Region","garissa","Four or more ANC visits",249,29.72,2.66,24.52,34.93
+"Region","garissa","Skilled birth attendance",249,69.15,5.6,58.18,80.12
+"Region","garissa","Facility delivery",249,62.46,5.19,52.29,72.63
+"Region","garissa","Caesarean section",249,15.23,3.74,7.9,22.56
+"Region","garissa","Newborn health check",242,20.03,5.02,10.18,29.87
+"Region","homa bay","Four or more ANC visits",217,67.95,4.24,59.65,76.26
+"Region","homa bay","Skilled birth attendance",218,89.81,2.57,84.77,94.85
+"Region","homa bay","Facility delivery",216,90.54,2.39,85.85,95.23
+"Region","homa bay","Caesarean section",218,10.54,2.76,5.13,15.94
+"Region","homa bay","Newborn health check",216,23.14,2.71,17.83,28.45
+"Region","isiolo","Four or more ANC visits",252,51.91,3.35,45.34,58.48
+"Region","isiolo","Skilled birth attendance",253,86.71,3.39,80.06,93.36
+"Region","isiolo","Facility delivery",253,85.11,3.82,77.63,92.59
+"Region","isiolo","Caesarean section",253,12.75,2.68,7.49,18
+"Region","isiolo","Newborn health check",251,11.17,2.04,7.16,15.17
+"Region","kajiado","Four or more ANC visits",232,80.2,2.99,74.34,86.06
+"Region","kajiado","Skilled birth attendance",232,81.9,4.19,73.68,90.12
+"Region","kajiado","Facility delivery",232,81.44,4.52,72.58,90.3
+"Region","kajiado","Caesarean section",232,20.47,5.51,9.67,31.26
+"Region","kajiado","Newborn health check",228,82.31,2.67,77.08,87.53
+"Region","kakamega","Four or more ANC visits",233,74.68,2.75,69.29,80.07
+"Region","kakamega","Skilled birth attendance",233,96.14,1.25,93.69,98.59
+"Region","kakamega","Facility delivery",232,97.03,1.19,94.71,99.36
+"Region","kakamega","Caesarean section",233,8.02,1.63,4.82,11.21
+"Region","kakamega","Newborn health check",231,18.99,2.22,14.65,23.34
+"Region","kericho","Four or more ANC visits",218,60.1,4.26,51.75,68.45
+"Region","kericho","Skilled birth attendance",218,93.35,1.75,89.93,96.77
+"Region","kericho","Facility delivery",218,91.34,2,87.42,95.25
+"Region","kericho","Caesarean section",218,19.02,3.01,13.12,24.91
+"Region","kericho","Newborn health check",217,11.34,2.03,7.36,15.32
+"Region","kiambu","Four or more ANC visits",194,71.11,3.7,63.87,78.36
+"Region","kiambu","Skilled birth attendance",194,98.75,0.73,97.31,100.18
+"Region","kiambu","Facility delivery",193,98.25,0.89,96.51,99.98
+"Region","kiambu","Caesarean section",194,31.72,3.18,25.49,37.94
+"Region","kiambu","Newborn health check",190,34.95,2.84,29.38,40.51
+"Region","kilifi","Four or more ANC visits",203,72.75,3.22,66.44,79.06
+"Region","kilifi","Skilled birth attendance",203,83.98,3.31,77.49,90.47
+"Region","kilifi","Facility delivery",201,83.15,2.73,77.81,88.49
+"Region","kilifi","Caesarean section",203,8.42,1.47,5.54,11.3
+"Region","kilifi","Newborn health check",199,23.02,3.15,16.85,29.18
+"Region","kirinyaga","Four or more ANC visits",137,67.77,4.5,58.95,76.59
+"Region","kirinyaga","Skilled birth attendance",138,97.04,1.87,93.38,100.7
+"Region","kirinyaga","Facility delivery",138,97.04,1.87,93.38,100.7
+"Region","kirinyaga","Caesarean section",138,36.19,4.49,27.39,44.98
+"Region","kirinyaga","Newborn health check",136,67.17,3.18,60.94,73.39
+"Region","kisii","Four or more ANC visits",185,60.04,4.71,50.81,69.26
+"Region","kisii","Skilled birth attendance",185,92.64,1.69,89.32,95.96
+"Region","kisii","Facility delivery",184,92.64,1.86,89,96.28
+"Region","kisii","Caesarean section",185,20.1,2.53,15.15,25.05
+"Region","kisii","Newborn health check",183,15.27,2.68,10.02,20.53
+"Region","kisumu","Four or more ANC visits",241,62.76,3.65,55.6,69.92
+"Region","kisumu","Skilled birth attendance",241,97.99,0.89,96.25,99.74
+"Region","kisumu","Facility delivery",241,96.71,1.28,94.19,99.22
+"Region","kisumu","Caesarean section",241,8.97,1.94,5.17,12.77
+"Region","kisumu","Newborn health check",239,37.14,4.03,29.25,45.04
+"Region","kitui","Four or more ANC visits",179,69.77,4,61.94,77.61
+"Region","kitui","Skilled birth attendance",179,85.06,3.66,77.88,92.24
+"Region","kitui","Facility delivery",177,79.65,4.46,70.91,88.38
+"Region","kitui","Caesarean section",179,14.65,3.05,8.68,20.63
+"Region","kitui","Newborn health check",178,42.8,5.07,32.87,52.73
+"Region","kwale","Four or more ANC visits",225,69.23,3.99,61.41,77.05
+"Region","kwale","Skilled birth attendance",225,90.02,1.94,86.22,93.82
+"Region","kwale","Facility delivery",222,86.56,3.16,80.35,92.76
+"Region","kwale","Caesarean section",225,7.97,1.78,4.49,11.46
+"Region","kwale","Newborn health check",222,15.99,2.49,11.11,20.88
+"Region","laikipia","Four or more ANC visits",144,64.02,4.1,55.99,72.05
+"Region","laikipia","Skilled birth attendance",144,92.37,2.54,87.39,97.35
+"Region","laikipia","Facility delivery",144,90.02,3.78,82.61,97.43
+"Region","laikipia","Caesarean section",144,11.58,2.91,5.86,17.29
+"Region","laikipia","Newborn health check",143,48.14,4.7,38.93,57.35
+"Region","lamu","Four or more ANC visits",225,72.02,3.29,65.58,78.47
+"Region","lamu","Skilled birth attendance",225,93.09,2.74,87.71,98.46
+"Region","lamu","Facility delivery",225,89.63,2.98,83.8,95.47
+"Region","lamu","Caesarean section",225,16.82,2.54,11.84,21.79
+"Region","lamu","Newborn health check",221,22.72,3.44,15.98,29.46
+"Region","machakos","Four or more ANC visits",155,75.1,4.19,66.89,83.32
+"Region","machakos","Skilled birth attendance",155,94.47,1.88,90.78,98.16
+"Region","machakos","Facility delivery",155,95.24,1.83,91.66,98.82
+"Region","machakos","Caesarean section",155,20.94,3.35,14.38,27.5
+"Region","machakos","Newborn health check",152,16.74,3.09,10.69,22.8
+"Region","makueni","Four or more ANC visits",183,76.08,4.12,68,84.17
+"Region","makueni","Skilled birth attendance",183,94.73,1.56,91.66,97.79
+"Region","makueni","Facility delivery",183,92.84,2,88.92,96.76
+"Region","makueni","Caesarean section",183,22.56,3.58,15.54,29.58
+"Region","makueni","Newborn health check",180,21.7,4.09,13.68,29.71
+"Region","mandera","Four or more ANC visits",395,37.95,3.82,30.46,45.44
+"Region","mandera","Skilled birth attendance",398,53,4.65,43.88,62.12
+"Region","mandera","Facility delivery",398,49.57,4.5,40.76,58.39
+"Region","mandera","Caesarean section",398,2.83,0.83,1.19,4.46
+"Region","mandera","Newborn health check",395,13.88,2.17,9.63,18.13
+"Region","marsabit","Four or more ANC visits",278,67.09,4.12,59.01,75.17
+"Region","marsabit","Skilled birth attendance",278,69.09,3.84,61.57,76.61
+"Region","marsabit","Facility delivery",278,59.16,5.3,48.78,69.55
+"Region","marsabit","Caesarean section",278,5.5,1.25,3.05,7.95
+"Region","marsabit","Newborn health check",275,17.36,2.58,12.3,22.42
+"Region","meru","Four or more ANC visits",175,46.26,4.23,37.97,54.54
+"Region","meru","Skilled birth attendance",175,93.29,2.44,88.51,98.07
+"Region","meru","Facility delivery",173,95.59,1.95,91.76,99.42
+"Region","meru","Caesarean section",175,21.5,3.35,14.94,28.06
+"Region","meru","Newborn health check",172,33.76,4.12,25.69,41.82
+"Region","migori","Four or more ANC visits",272,61.66,4.27,53.29,70.03
+"Region","migori","Skilled birth attendance",272,92.98,1.5,90.04,95.92
+"Region","migori","Facility delivery",265,94.62,1.32,92.04,97.2
+"Region","migori","Caesarean section",272,8.19,1.93,4.41,11.98
+"Region","migori","Newborn health check",269,54.87,3.41,48.19,61.55
+"Region","mombasa","Four or more ANC visits",184,69.54,4.14,61.43,77.65
+"Region","mombasa","Skilled birth attendance",185,94.84,1.61,91.68,98
+"Region","mombasa","Facility delivery",185,94.84,1.61,91.68,98
+"Region","mombasa","Caesarean section",185,21.45,3.03,15.52,27.38
+"Region","mombasa","Newborn health check",181,19.44,3.48,12.62,26.26
+"Region","murang'a","Four or more ANC visits",151,61.22,6.3,48.87,73.56
+"Region","murang'a","Skilled birth attendance",151,96.35,1.58,93.25,99.44
+"Region","murang'a","Facility delivery",151,95.53,1.76,92.09,98.98
+"Region","murang'a","Caesarean section",151,24.6,4.34,16.09,33.1
+"Region","murang'a","Newborn health check",146,10.3,2.39,5.62,14.98
+"Region","nairobi","Four or more ANC visits",241,81.87,3.37,75.26,88.48
+"Region","nairobi","Skilled birth attendance",242,99.49,0.42,98.67,100.31
+"Region","nairobi","Facility delivery",242,99.49,0.42,98.67,100.31
+"Region","nairobi","Caesarean section",242,27.98,4.64,18.89,37.06
+"Region","nairobi","Newborn health check",239,62.11,3.45,55.36,68.87
+"Region","nakuru","Four or more ANC visits",242,75.17,3.12,69.05,81.3
+"Region","nakuru","Skilled birth attendance",242,93.49,1.76,90.04,96.94
+"Region","nakuru","Facility delivery",241,94.3,1.5,91.36,97.23
+"Region","nakuru","Caesarean section",242,16.37,3.03,10.42,22.32
+"Region","nakuru","Newborn health check",235,11.87,2.27,7.42,16.31
+"Region","nandi","Four or more ANC visits",198,64.64,3.55,57.68,71.6
+"Region","nandi","Skilled birth attendance",199,87.93,3.23,81.6,94.26
+"Region","nandi","Facility delivery",199,85.99,3.39,79.35,92.63
+"Region","nandi","Caesarean section",199,11.18,2.35,6.58,15.79
+"Region","nandi","Newborn health check",194,30.18,4.38,21.6,38.76
+"Region","narok","Four or more ANC visits",305,59.47,3.4,52.81,66.13
+"Region","narok","Skilled birth attendance",305,71.35,5.31,60.93,81.76
+"Region","narok","Facility delivery",303,71.27,5.33,60.82,81.72
+"Region","narok","Caesarean section",305,9.72,2.5,4.83,14.61
+"Region","narok","Newborn health check",299,47.86,1.72,44.49,51.23
+"Region","nyamira","Four or more ANC visits",140,66.3,3.64,59.17,73.43
+"Region","nyamira","Skilled birth attendance",140,93.42,2.66,88.21,98.63
+"Region","nyamira","Facility delivery",139,94.96,2.41,90.23,99.68
+"Region","nyamira","Caesarean section",140,15.46,3.42,8.74,22.17
+"Region","nyamira","Newborn health check",133,10.01,3.51,3.13,16.89
+"Region","nyandarua","Four or more ANC visits",161,61.88,3.13,55.75,68.02
+"Region","nyandarua","Skilled birth attendance",161,97.77,1.12,95.57,99.96
+"Region","nyandarua","Facility delivery",159,98.27,1.02,96.27,100.28
+"Region","nyandarua","Caesarean section",161,15.78,3.15,9.6,21.95
+"Region","nyandarua","Newborn health check",158,17.36,3.8,9.92,24.81
+"Region","nyeri","Four or more ANC visits",137,77.92,3.12,71.82,84.03
+"Region","nyeri","Skilled birth attendance",137,99.4,0.62,98.19,100.6
+"Region","nyeri","Facility delivery",137,99.4,0.62,98.19,100.6
+"Region","nyeri","Caesarean section",137,21.81,3.46,15.04,28.59
+"Region","nyeri","Newborn health check",134,23.32,3.27,16.91,29.73
+"Region","samburu","Four or more ANC visits",305,57.83,4.65,48.71,66.95
+"Region","samburu","Skilled birth attendance",305,56.19,6.42,43.62,68.77
+"Region","samburu","Facility delivery",305,55.03,6.4,42.48,67.58
+"Region","samburu","Caesarean section",305,6.43,2.19,2.14,10.73
+"Region","samburu","Newborn health check",298,18.55,2.61,13.43,23.66
+"Region","siaya","Four or more ANC visits",218,67.01,3.22,60.7,73.32
+"Region","siaya","Skilled birth attendance",218,95.66,1.31,93.09,98.22
+"Region","siaya","Facility delivery",217,92.81,1.83,89.23,96.39
+"Region","siaya","Caesarean section",218,14.6,2.57,9.56,19.63
+"Region","siaya","Newborn health check",208,19.88,3,13.99,25.76
+"Region","taita taveta","Four or more ANC visits",136,65.25,5.94,53.6,76.9
+"Region","taita taveta","Skilled birth attendance",136,95.39,1.94,91.59,99.19
+"Region","taita taveta","Facility delivery",136,93.57,2.16,89.34,97.79
+"Region","taita taveta","Caesarean section",136,26.03,3.54,19.1,32.96
+"Region","taita taveta","Newborn health check",133,10.85,2.51,5.94,15.76
+"Region","tana river","Four or more ANC visits",300,62.86,4.08,54.86,70.87
+"Region","tana river","Skilled birth attendance",300,60.57,6.65,47.55,73.6
+"Region","tana river","Facility delivery",299,54.23,7.37,39.78,68.67
+"Region","tana river","Caesarean section",300,6.91,1.98,3.03,10.79
+"Region","tana river","Newborn health check",296,19.93,2.96,14.13,25.72
+"Region","tharaka-nithi","Four or more ANC visits",152,66.81,4.11,58.76,74.87
+"Region","tharaka-nithi","Skilled birth attendance",153,94.55,2.22,90.2,98.89
+"Region","tharaka-nithi","Facility delivery",151,95.2,2.22,90.85,99.55
+"Region","tharaka-nithi","Caesarean section",153,33.11,4.59,24.11,42.11
+"Region","tharaka-nithi","Newborn health check",151,36.66,3.97,28.88,44.44
+"Region","trans nzoia","Four or more ANC visits",212,68.96,3.36,62.37,75.54
+"Region","trans nzoia","Skilled birth attendance",212,91.36,2.11,87.23,95.49
+"Region","trans nzoia","Facility delivery",210,91.04,2.03,87.06,95.01
+"Region","trans nzoia","Caesarean section",212,10.17,2.23,5.79,14.55
+"Region","trans nzoia","Newborn health check",206,22.71,3.36,16.13,29.3
+"Region","turkana","Four or more ANC visits",302,60.03,3,54.16,65.9
+"Region","turkana","Skilled birth attendance",302,53.61,5.12,43.58,63.64
+"Region","turkana","Facility delivery",294,52.47,5.24,42.2,62.74
+"Region","turkana","Caesarean section",302,4.09,1.29,1.57,6.61
+"Region","turkana","Newborn health check",299,22.8,3.41,16.12,29.49
+"Region","uasin gishu","Four or more ANC visits",226,71.11,2.84,65.54,76.69
+"Region","uasin gishu","Skilled birth attendance",226,93.88,1.59,90.76,96.99
+"Region","uasin gishu","Facility delivery",225,93.83,1.61,90.67,96.98
+"Region","uasin gishu","Caesarean section",226,13.32,2.62,8.18,18.45
+"Region","uasin gishu","Newborn health check",221,24.48,2.52,19.55,29.41
+"Region","vihiga","Four or more ANC visits",177,81.77,3.4,75.1,88.43
+"Region","vihiga","Skilled birth attendance",177,97.2,1.27,94.71,99.69
+"Region","vihiga","Facility delivery",176,97.18,1.28,94.67,99.69
+"Region","vihiga","Caesarean section",177,15.97,3.55,9.02,22.93
+"Region","vihiga","Newborn health check",172,10.29,2.18,6.02,14.55
+"Region","wajir","Four or more ANC visits",294,44.43,5.25,34.14,54.71
+"Region","wajir","Skilled birth attendance",294,51.63,6.56,38.76,64.49
+"Region","wajir","Facility delivery",294,49.36,6.77,36.09,62.62
+"Region","wajir","Caesarean section",294,3.81,1.36,1.15,6.47
+"Region","wajir","Newborn health check",278,6.6,1.82,3.03,10.18
+"Region","west pokot","Four or more ANC visits",422,35.54,3.99,27.71,43.37
+"Region","west pokot","Skilled birth attendance",422,63.93,5.42,53.31,74.55
+"Region","west pokot","Facility delivery",418,59.45,5.67,48.35,70.56
+"Region","west pokot","Caesarean section",422,8.55,2.89,2.89,14.2
+"Region","west pokot","Newborn health check",415,23.59,3.48,16.76,30.42

@@ -1,52 +1,41 @@
-﻿.Rhistory
-.RData
-.Rproj.user/
-.Ruserdata
-.Renviron
-.DS_Store
-Thumbs.db
-~$*
-renv/library/
-renv/staging/
-# Restricted and raw survey data
-data/raw/*
-!data/raw/.gitkeep
-
-# Local intermediate and processed datasets
-data/interim/*
-!data/interim/.gitkeep
-
-data/processed/*
-!data/processed/.gitkeep
-
-# Generated outputs
-outputs/figures/*
-!outputs/figures/.gitkeep
-
-outputs/tables/*
-!outputs/tables/.gitkeep
-
-# Statistical data files
-*.dta
-*.sav
-*.sas7bdat
-# R files
+# R and RStudio temporary files
 .Rhistory
 .RData
 .Ruserdata
 .Rproj.user/
 .Renviron
 
-# Local data – never upload restricted DHS microdata
-data/raw/*
-data/processed/*
-*.dta
-*.sav
-*.por
-*.sas7bdat
-*.zip
-
-# Temporary and system files
+# Operating system files
 .DS_Store
 Thumbs.db
 ~$*
+
+# renv local packages
+renv/library/
+renv/staging/
+
+# Restricted DHS microdata and local datasets
+data/raw/
+data/interim/
+data/processed/
+*.dta
+*.DTA
+*.sav
+*.por
+*.sas7bdat
+*.rds
+*.zip
+*.do
+*.DO
+*.dct
+*.DCT
+*.frq
+*.FRQ
+*.frw
+*.FRW
+*.map
+*.MAP
+
+# Temporary Quarto files
+reports/*.knit.md
+reports/*.log

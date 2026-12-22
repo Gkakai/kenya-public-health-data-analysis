@@ -1,4 +1,4 @@
-
+source("R/01_inspect_kdhs_data.R")
 # Kenya Public Health Data Analysis
 # Maternal Health - KDHS 2022
 
